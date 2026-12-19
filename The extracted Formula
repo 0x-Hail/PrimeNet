@@ -1,0 +1,14 @@
+    === EXTRACTED MATHEMATICAL FORMULA FROM SPECTRAL PRIMENET ===
+pi(x) ≈ R(x) + (sqrt(x) / ln(x)) * sum_{k=1}^{500} [ A_k * sin(gamma_k * ln(x)) + B_k * cos(gamma_k * ln(x)) ]
+
+Top 10 Zeta Zero Frequencies (Learned Weights vs. Riemann's 1859 Analytical Coefficients):
+Zero # 1 (gamma= 14.1347) | Learned: (-0.13669*sin + -0.00323*cos) | Riemann Theory: (-0.14132*sin + -0.00500*cos)
+Zero # 2 (gamma= 21.0220) | Learned: (-0.08979*sin + -0.00009*cos) | Riemann Theory: (-0.09508*sin + -0.00226*cos)
+Zero # 3 (gamma= 25.0109) | Learned: (-0.07813*sin + -0.00350*cos) | Riemann Theory: (-0.07993*sin + -0.00160*cos)
+Zero # 4 (gamma= 30.4249) | Learned: (-0.06468*sin + -0.00205*cos) | Riemann Theory: (-0.06572*sin + -0.00108*cos)
+Zero # 5 (gamma= 32.9351) | Learned: (-0.06041*sin + +0.00097*cos) | Riemann Theory: (-0.06071*sin + -0.00092*cos)
+Zero # 6 (gamma= 37.5862) | Learned: (-0.05483*sin + -0.00021*cos) | Riemann Theory: (-0.05320*sin + -0.00071*cos)
+Zero # 7 (gamma= 40.9187) | Learned: (-0.04832*sin + -0.00050*cos) | Riemann Theory: (-0.04887*sin + -0.00060*cos)
+Zero # 8 (gamma= 43.3271) | Learned: (-0.04620*sin + -0.00098*cos) | Riemann Theory: (-0.04615*sin + -0.00053*cos)
+Zero # 9 (gamma= 48.0052) | Learned: (-0.03956*sin + -0.00185*cos) | Riemann Theory: (-0.04166*sin + -0.00043*cos)
+Zero #10 (gamma= 49.7738) | Learned: (-0.03907*sin + +0.00012*cos) | Riemann Theory: (-0.04018*sin + -0.00040*cos)
