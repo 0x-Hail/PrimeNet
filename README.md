@@ -1,8 +1,8 @@
-### PrimeNet
+# PrimeNet
 A neural network trained to be faster than the reinmann formula while getting a really high accuracy,the ideas are mine the code is ai generated.
 
 
-# Spectral PrimeNet: Neural Surrogate for Riemann's Explicit Formula
+## Spectral PrimeNet: Neural Surrogate for Riemann's Explicit Formula
 
 A PyTorch research experiment exploring whether a neural network can learn the prime-counting function $\pi(x)$ from Riemann zeta zero frequencies—and benchmarking its speed and extrapolation accuracy against Riemann's analytical explicit formula.
 
